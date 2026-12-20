@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Sentiment Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Product Sentiment Analyzer</h1>
+    <p>AI-Based Customer Review Analysis Dashboard</p>
+
+    <!-- Dashboard Cards -->
+    <div class="dashboard">
+
+        <div class="card">
+            <h2>Total Reviews</h2>
+            <h3 id="totalCount">0</h3>
+        </div>
+
+        <div class="card positive">
+            <h2>Positive</h2>
+            <h3 id="positiveCount">0</h3>
+        </div>
+
+        <div class="card negative">
+            <h2>Negative</h2>
+            <h3 id="negativeCount">0</h3>
+        </div>
+
+        <div class="card neutral">
+            <h2>Neutral</h2>
+            <h3 id="neutralCount">0</h3>
+        </div>
+
+    </div>
+
+    <!-- Product Details -->
+    <div class="review-box">
+
+        <h2>Product Details</h2>
+
+        <input
+            type="text"
+            id="productName"
+            placeholder="Enter Product Name"
+        >
+
+        <h2 style="margin-top:25px;">
+            Enter Product Review
+        </h2>
+
+        <textarea
+            id="review"
+            placeholder="Write your product review here..."
+        ></textarea>
+
+        <button onclick="analyzeReview()">
+            Analyze Sentiment
+        </button>
+
+    </div>
+
+    <!-- Chart -->
+    <div class="chart-box">
+
+        <h2>Sentiment Analysis Chart</h2>
+
+        <canvas id="sentimentChart"></canvas>
+
+    </div>
+
+    <!-- Analysis Result -->
+    <div class="result-box">
+
+        <h2>Analysis Result</h2>
+
+        <h3 id="sentiment">
+            Your result will appear here
+        </h3>
+
+        <p id="polarity"></p>
+
+        <p id="message"></p>
+
+    </div>
+
+    <!-- Review History -->
+    <div class="history-box">
+
+        <h2>Review History</h2>
+
+        <button onclick="downloadCSV()">
+            Download Report
+        </button>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>S.No</th>
+                    <th>Product Name</th>
+                    <th>Customer Review</th>
+                    <th>Sentiment</th>
+                    <th>Polarity</th>
+                </tr>
+            </thead>
+
+            <tbody id="historyTable">
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Sentiment Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Product Sentiment Analyzer</h1>
+        <p>Analyze customer reviews using AI</p>
+
+        <div class="review-box">
+            <h2>Enter Product Review</h2>
+
+            <textarea
+                id="review"
+                placeholder="Write your product review here..."
+            ></textarea>
+
+            <button onclick="analyzeReview()">
+                Analyze Sentiment
+            </button>
+        </div>
+
+        <div class="result-box">
+            <h2>Analysis Result</h2>
+
+            <h3 id="sentiment">Your result will appear here</h3>
+
+            <p id="polarity"></p>
+            <p id="message"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
